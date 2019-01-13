@@ -6,3 +6,4 @@ Version 1.04:
 * Many bugfixes and memory leak fixes.
 * Changed armor icon and added Grenade item to be picked up.
 * Added firing particle effect.
+* Added Game banner into main menu.
